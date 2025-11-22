@@ -16,7 +16,7 @@ This repository showcases my QA Engineer skill set in 2025:
 Located in [`ui-automation`](./ui-automation).
 
 - Tech stack: Playwright, TypeScript, npm
-- Demo under test: https://www.saucedemo.com/
+- Demo under test: https://vlc.kelmass.com/login/
 - To run tests:
 
 ```bash
