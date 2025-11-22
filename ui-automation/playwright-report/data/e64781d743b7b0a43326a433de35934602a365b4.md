@@ -1,0 +1,81 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic:
+    - link "Skip to navigation" [ref=e2] [cursor=pointer]:
+      - /url: "#main-navigation"
+    - link "Skip to search form" [ref=e3] [cursor=pointer]:
+      - /url: "#themeskipto-search"
+    - link "Skip to login form" [ref=e4] [cursor=pointer]:
+      - /url: "#themeskipto-login"
+    - link "Skip to footer" [ref=e5] [cursor=pointer]:
+      - /url: "#footer"
+    - link "Skip to main content" [ref=e6] [cursor=pointer]:
+      - /url: "#maincontent"
+  - button "Accessibility options" [ref=e7] [cursor=pointer]:
+    - img [ref=e9]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e22]:
+        - link "KELMASS VLC" [ref=e25] [cursor=pointer]:
+          - /url: https://vlc.kelmass.com/
+          - img "KELMASS VLC" [ref=e26]
+        - text: 
+        - generic: 
+        - button "" [ref=e29] [cursor=pointer]:
+          - generic [ref=e30]: 
+      - heading "Log in to the site" [level=1] [ref=e38]
+      - navigation "Navigation bar" [ref=e45]:
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - link "Home" [ref=e48] [cursor=pointer]:
+              - /url: https://vlc.kelmass.com/
+          - listitem [ref=e49]:
+            - text: 
+            - generic [ref=e50]: Log in to the site
+    - main [ref=e57]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - heading "Log in" [level=2] [ref=e61]
+          - link "Skip to create new account" [ref=e62] [cursor=pointer]:
+            - /url: https://vlc.kelmass.com/login/signup.php
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - text: 
+              - generic [ref=e66]: Username
+              - textbox "Username" [ref=e67]
+            - generic [ref=e68]:
+              - text: 
+              - generic [ref=e69]: Password
+              - textbox "Password" [ref=e70]
+            - link "Forgotten your username or password?" [ref=e72] [cursor=pointer]:
+              - /url: https://vlc.kelmass.com/login/forgot_password.php
+            - button "Log in" [ref=e74] [cursor=pointer]
+          - generic [ref=e75]:
+            - text: Cookies must be enabled in your browser.
+            - link "Cookies notice" [ref=e76] [cursor=pointer]:
+              - /url: "#"
+            - text: .
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - heading "Is this your first time here?" [level=2] [ref=e79]
+            - text: For full access to this site, you first need to create an account.
+          - link "Create new account" [ref=e81] [cursor=pointer]:
+            - /url: https://vlc.kelmass.com/login/signup.php
+    - contentinfo [ref=e83]:
+      - generic [ref=e86]:
+        - generic [ref=e88]:
+          - paragraph [ref=e89]: Copyright ©KELMASS 2025. All rights reserved.
+          - list
+        - generic [ref=e90]:
+          - link "Data retention summary" [ref=e92] [cursor=pointer]:
+            - /url: https://vlc.kelmass.com/admin/tool/dataprivacy/summary.php
+          - link "Get the mobile app" [ref=e93] [cursor=pointer]:
+            - /url: https://download.moodle.org/mobile?version=2023042401.03&lang=en&iosappid=633359593&androidappid=com.moodle.moodlemobile
+  - button "" [ref=e94] [cursor=pointer]:
+    - generic [ref=e95]: 
+  - link "Scroll to top" [ref=e96] [cursor=pointer]:
+    - /url: "#page"
+  - text:   
+```
